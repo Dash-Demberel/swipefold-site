@@ -59,6 +59,10 @@ h1 em{font-style:normal;color:var(--accent)}
 .store{display:inline-flex;flex-direction:column;justify-content:center;border:1.5px solid var(--ink);border-radius:12px;padding:9px 16px;min-width:170px;background:var(--paper)}
 .store small{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
 .store b{font-size:17px;font-weight:700}
+a.store{text-decoration:none;color:inherit}
+.store.live{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.store.live small{color:inherit;opacity:.75}
+.store.live:hover{opacity:.9}
 .note{font-size:14px;color:var(--muted);margin-top:14px}
 
 /* phone demo */
