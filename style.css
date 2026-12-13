@@ -56,7 +56,7 @@ h1{font-family:var(--f-display);font-weight:800;font-stretch:112%;font-size:clam
 h1 em{font-style:normal;color:var(--accent)}
 .lede{font-size:clamp(17px,2vw,20px);color:var(--muted);max-width:34em;margin:0 0 28px}
 .stores{display:flex;flex-wrap:wrap;gap:10px}
-.store{display:inline-flex;flex-direction:column;justify-content:center;border:1.5px solid var(--ink);border-radius:12px;padding:9px 16px;min-width:170px;background:var(--paper)}
+.store{display:inline-flex;flex-direction:column;justify-content:center;border:1.5px solid var(--ink);border-radius:12px;padding:9px 16px;min-width:170px;flex:0 0 190px;background:var(--paper)}
 .store small{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
 .store b{font-size:17px;font-weight:700}
 a.store{text-decoration:none;color:inherit}
