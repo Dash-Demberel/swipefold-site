@@ -136,3 +136,7 @@ footer a{color:var(--muted)}
 .doc .updated{font-family:var(--f-mono);font-size:13px;color:var(--muted)}
 .doc ul{padding-left:20px}
 .doc li{margin-bottom:6px}
+footer .social{flex:1 0 100%;display:flex;flex-wrap:wrap;gap:10px;margin-bottom:6px}
+footer .social a{display:inline-flex;align-items:center;gap:8px;padding:9px 14px 9px 11px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink);text-decoration:none;font-weight:600;font-size:14px;transition:background .15s,border-color .15s}
+footer .social a:hover{border-color:var(--muted)}
+footer .social svg{width:20px;height:20px;fill:currentColor;flex:none}
