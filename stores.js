@@ -2,7 +2,7 @@
    Reads ?s=<tag> from the address, keeps it for this visit in sessionStorage, and rewrites the two store links.
    No cookies, no personal data: only the button links change. */
 (function () {
-  var PT = ""; // App Store provider token from App Store Connect (Dash adds it). Empty = links work, Apple just can't credit campaigns.
+  var PT = "129734689"; // App Store provider token from App Store Connect (Dash adds it). Empty = links work, Apple just can't credit campaigns.
   var CAMPAIGN = "launch_dec26";
   var TAGS = { // s : [Google Play utm_source, App Store ct]
     ig: ["instagram", "ig_bio"],
