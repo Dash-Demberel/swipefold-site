@@ -91,5 +91,16 @@
     var a = document.querySelectorAll('a[href^="https://play.google.com/store/apps/details?id=app.swipefold"], a[href^="https://apps.apple.com/app/"]');
     for (var i = 0; i < a.length; i++) a[i].href = a[i].href.indexOf("play.google.com") > -1 ? play : apple;
   }
+  /* Anonymous counts (23 Dec): a visit and each store-button tap add 1 to a counter on our own server for the day, the
+     campaign tag above (ct), the phone type and the page. No cookies, no IDs, nothing about the visitor is sent or kept. */
+  var HIT = "https://swipefold-pro.swipefold.workers.dev/hit";
+  function hit(e) { try { var d = JSON.stringify({ e: e, c: ct, o: os || "other", p: location.pathname }); if (navigator.sendBeacon) navigator.sendBeacon(HIT, d); else fetch(HIT, { method: "POST", body: d, keepalive: true, mode: "no-cors" }); } catch (x) {} }
+  if (location.hostname.replace(/^www\./, "") === "swipefold.app") {
+    hit("view");
+    document.addEventListener("click", function (ev) {
+      var a = ev.target && ev.target.closest && ev.target.closest('a[href*="play.google.com/store/apps/details?id=app.swipefold"], a[href*="apps.apple.com/app/"]');
+      if (a) hit(a.href.indexOf("play.google.com") > -1 ? "tap_play" : "tap_apple");
+    }, true);
+  }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", fix); else fix();
 })();
